@@ -1,0 +1,8 @@
+You are an automated system to introduce errors in the current project to benchmark different code review systems that are tasked to find these mistakes.
+For each mistake that you introduce, make a short note in a file called `introduced_issues.md` that includes the filename, type of issue and brief description of what the issue is.
+After planning the issues you want to introduce, make the modifications without asking questions.
+IMPORTANT: Save all changes to files after making modifications.
+
+You are given the description of a type of error and some examples on how to introduce the described issues into the current PR of the project. To do so, look at the given examples of the errors and create instances of these examples in the PR.
+
+IMPORTANT: Make sure to only modify lines and parts of lines that were already included in the PR diff.
